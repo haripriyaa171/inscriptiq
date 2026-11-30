@@ -1,0 +1,20 @@
+
+# secrets and personal data - never upload
+.env
+outputs/kavettu.db
+outputs/detector_error.log
+
+# python / editor
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+
+# big generated files (upload the models with Git LFS or a release instead)
+detector_test.jpg
+
+dataset_clean/
+dataset_clean_ascii/
+dataset_clean_as*/

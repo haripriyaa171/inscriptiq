@@ -1,0 +1,114 @@
+[
+ {
+  "id": "T1",
+  "name": "Brihadisvara Temple",
+  "place": "Thanjavur",
+  "lat": 10.7828,
+  "lon": 79.1318,
+  "builder": "Rajaraja I",
+  "period": "Chola, completed 1010 CE",
+  "description": "Great Living Chola Temple at Thanjavur. Its walls carry many inscriptions.",
+  "source": "UNESCO World Heritage - Great Living Chola Temples (SEED ENTRY: verify before presenting)",
+  "inscriptions": [
+   {
+    "title": "Order on the base of the vimana",
+    "ruler": "Rajaraja I",
+    "text": "Long record (107 paragraphs) on the base of the main tower: the king's instructions for inscribing it, how he carried out the temple plan, and gifts made by him, his sister Kundavai, his queens and others."
+   },
+   {
+    "title": "Daily worship and festivals",
+    "ruler": "Rajaraja I",
+    "text": "Records the parts of the temple, daily rituals, offerings and the monthly and yearly festivals."
+   },
+   {
+    "title": "People of the temple",
+    "ruler": "Rajaraja I",
+    "text": "About 600 people were attached to the temple: dancers, musicians, attendants, cooks, torch-bearers and others."
+   },
+   {
+    "title": "Gift of bronze images",
+    "ruler": "Rajaraja I",
+    "text": "A list of 66 bronze images given by the king, Kundavai and the queens, with their jewellery and measurements. Only a dancing Siva and Sivakami survive."
+   },
+   {
+    "title": "Temple accounts",
+    "ruler": "Rajaraja I",
+    "text": "Sources of income, payment methods, loans to village assemblies and craft guilds, and how temple property was accounted for."
+   }
+  ],
+  "inscriptions_source": "https://tamilnadu-favtourism.blogspot.com/2016/01/brihadeeswarar-temple-inscriptions.html"
+ },
+ {
+  "id": "T2",
+  "name": "Gangaikondacholisvaram Temple",
+  "place": "Gangaikonda Cholapuram",
+  "lat": 11.206,
+  "lon": 79.449,
+  "builder": "Rajendra I",
+  "period": "Chola, 11th century CE",
+  "description": "Chola temple built by Rajendra I, part of the Great Living Chola Temples.",
+  "source": "UNESCO World Heritage - Great Living Chola Temples (SEED ENTRY: verify; coordinates approximate)",
+  "inscriptions": [
+   {
+    "title": "Land gifts for worship",
+    "ruler": "Virarajendra Chola, 5th year",
+    "text": "The earliest and longest record (about 216 lines): gifts of village lands for the temple's worship, with boundaries, tax exemptions and the officers involved."
+   },
+   {
+    "title": "Yearly paddy to the temple",
+    "ruler": "Virarajendra Chola",
+    "text": "Lists the paddy that villages gave every year; the total is 1,03,893 kalams."
+   },
+   {
+    "title": "Victory pillar",
+    "ruler": "Kulottunga III",
+    "text": "Fragments recording the king's victories and the setting up of a victory pillar."
+   },
+   {
+    "title": "Daily worship founded",
+    "ruler": "Jatavarman Sundara Pandya, 2nd year",
+    "text": "Land given to start a daily worship called Sundara Pandyan Sandhi."
+   },
+   {
+    "title": "Special worship",
+    "ruler": "Vikrama Pandya, 6th year (1157)",
+    "text": "Rajakkalnayakan Sandhi, supported by 20 velis of land."
+   },
+   {
+    "title": "Gifts of a local chief",
+    "ruler": "Ekamranatha Gangeyan of Vaippur, 1463 CE",
+    "text": "Gifts of duties and house sites, and a mandapa named after him."
+   }
+  ],
+  "inscriptions_source": "https://tamilnadu-favtourism.blogspot.com/2015/11/gangaikonda-cholapuram-epigraphs.html"
+ },
+ {
+  "id": "T3",
+  "name": "Airavatesvara Temple",
+  "place": "Darasuram",
+  "lat": 10.9496,
+  "lon": 79.3576,
+  "builder": "Rajaraja II",
+  "period": "Chola, 12th century CE",
+  "description": "Chola temple at Darasuram, part of the Great Living Chola Temples.",
+  "source": "UNESCO World Heritage - Great Living Chola Temples (SEED ENTRY: verify; coordinates approximate)",
+  "inscriptions": [
+   {
+    "title": "Names of the 108 hymn-singers",
+    "ruler": "Not dated on the source",
+    "text": "Their names are engraved with their images on the wall of the enclosure."
+   },
+   {
+    "title": "Labels on the eastern gopuram",
+    "ruler": "Not dated on the source",
+    "text": "Short labels name the gods and figures carved on all four faces."
+   },
+   {
+    "title": "Building of the temple",
+    "ruler": "Rajaraja II",
+    "text": "The temple is dated 1146-1173 CE."
+   }
+  ],
+  "inscriptions_source": "https://www.wisdomlib.org/hinduism/book/later-chola-temples/d/doc212035.html"
+ }
+]

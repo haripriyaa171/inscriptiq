@@ -1,0 +1,14 @@
+[
+ {"id":"T1","name":"Brihadisvara Temple","place":"Thanjavur","lat":10.7828,"lon":79.1318,
+  "builder":"Rajaraja I","period":"Chola, completed 1010 CE",
+  "description":"Great Living Chola Temple at Thanjavur. Its walls carry many inscriptions.",
+  "source":"UNESCO World Heritage - Great Living Chola Temples (SEED ENTRY: verify before presenting)"},
+ {"id":"T2","name":"Gangaikondacholisvaram Temple","place":"Gangaikonda Cholapuram","lat":11.2060,"lon":79.4490,
+  "builder":"Rajendra I","period":"Chola, 11th century CE",
+  "description":"Chola temple built by Rajendra I, part of the Great Living Chola Temples.",
+  "source":"UNESCO World Heritage - Great Living Chola Temples (SEED ENTRY: verify; coordinates approximate)"},
+ {"id":"T3","name":"Airavatesvara Temple","place":"Darasuram","lat":10.9496,"lon":79.3576,
+  "builder":"Rajaraja II","period":"Chola, 12th century CE",
+  "description":"Chola temple at Darasuram, part of the Great Living Chola Temples.",
+  "source":"UNESCO World Heritage - Great Living Chola Temples (SEED ENTRY: verify; coordinates approximate)"}
+]

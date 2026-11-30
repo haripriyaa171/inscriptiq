@@ -1,0 +1,5 @@
+DHARMA Tamil Nadu epigraphic corpus (Task Force A) - https://dharmalekha.info
+Source repository: tfa-tamilnadu-epigraphy (ERC DHARMA, grant agreement no 809994)
+Licence stated in the files: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+knowledge/corpus.json is a derived work (text extracted from the XML, Tamil-script transliteration added automatically).
+Keep this attribution and share derived data under the same licence.

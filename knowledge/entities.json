@@ -1,0 +1,8 @@
+[
+ {"type":"dynasty","name":"Chola","aliases":["Chola","சோழ","சோழன்"],"source":"NAME LIST ONLY (SEED): add verified descriptions to facts.json"},
+ {"type":"dynasty","name":"Pandya","aliases":["Pandya","Pandiya","பாண்டிய","பாண்டியன்"],"source":"NAME LIST ONLY (SEED)"},
+ {"type":"dynasty","name":"Pallava","aliases":["Pallava","பல்லவ","பல்லவன்"],"source":"NAME LIST ONLY (SEED)"},
+ {"type":"dynasty","name":"Chera","aliases":["Chera","சேர","சேரன்"],"source":"NAME LIST ONLY (SEED)"},
+ {"type":"ruler","name":"Rajaraja I","aliases":["Rajaraja","ராஜராஜ","இராசராச"],"source":"NAME LIST ONLY (SEED)"},
+ {"type":"ruler","name":"Rajendra I","aliases":["Rajendra","ராஜேந்திர","இராசேந்திர"],"source":"NAME LIST ONLY (SEED)"}
+]

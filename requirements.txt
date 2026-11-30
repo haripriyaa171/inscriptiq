@@ -1,0 +1,17 @@
+numpy
+opencv-python
+Pillow
+scikit-learn
+streamlit>=1.46
+pandas
+tensorflow        # Keras CNN + CRNN (Python 3.10-3.12). Not needed for the sklearn route
+gTTS              # Audio History (needs internet)
+anthropic         # Translation / grounded summaries (set ANTHROPIC_API_KEY)
+# ultralytics     # optional: YOLO / RT-DETR for module 3
+
+lxml                 # only for build_corpus.py
+
+# RF-DETR letter detector (outputs/letter_detector_rfdetr.pth)
+torch
+rfdetr
+supervision
